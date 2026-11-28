@@ -1,4 +1,5 @@
 *{
+    max-width: 1400px;
     margin: 0;
     padding: 0;
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
@@ -55,4 +56,84 @@ header{
     border-radius: 50px;
     background-color: #8BAC3E;
     padding: 12px 18px;
+}
+.b1 span{
+    font-size: 14px;
+    font-weight: 500;
+    color: white;
+}
+.b1{
+    border: 1px solid #8BAC3E;
+    border-radius: 50px;
+    background-color: #8BAC3E;
+    padding: 12px 18px;
+}
+.container1{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+}
+.div3{
+    width: 40%;
+}
+.div3 h1{
+    font-size: 64px;
+    font-weight: 500;
+    color: #8BAC3E;
+    margin-bottom: 32px;
+}
+.div3 p{
+    font-size: 18px;
+    font-weight: 400;
+    color: #757575;
+    margin-bottom: 32px;
+}
+.div4{
+    display: flex;
+    gap: 16px;
+}
+.b2 span{
+    font-size: 14px;
+    font-weight: 500;
+    color: #333333;
+}
+.b2{
+    border: 1px solid #F2F2F2;
+    border-radius: 50px;
+    background-color: #F2F2F2;
+    padding: 12px 18px;
+}
+.div5{
+    position: relative;
+}
+.img1{
+    position: relative;
+    top: 60px;
+    left: 60px;
+    z-index: -2;
+}
+.img2{
+    z-index: -1;
+    position: absolute;
+    left: 0;
+}
+.div6{
+    position: relative;
+    bottom: 70px;
+    right: 60px;
+    background-color: white;
+    display: flex;
+    gap: 20px;
+    border: 1px solid white;
+    border-radius: 10px;
+    box-shadow: 1px 1px 10px lightgray;
+    width: 300px;
+    padding: 15px 0px;
+}
+.img3{
+    padding-left: 23px;
+}
+.div7{
+    line-height: 1.2;
 }
