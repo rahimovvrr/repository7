@@ -337,3 +337,88 @@ header{
     background-color: #8BAC3E;
     padding: 12px 22px;
 }
+.div30{
+    display: flex;
+    gap: 70px;
+    border: 1px solid #F9FFF6;
+    border-radius: 10px;
+    background-color: #F9FFF6;
+    padding: 79px 60px;
+}
+.div31 p{
+    font-size: 14px;
+    font-weight: 400;
+    color: #757575;
+    margin-bottom: 33px;
+}
+.div32{
+    display: flex;
+    gap: 10px;
+}
+.img4{
+    margin-bottom: 16px;
+}
+.div33 h4{
+    font-size: 18px;
+    font-weight: 500;
+    color: #333333;
+    margin-bottom: 33px;
+}
+.div33 p{
+    font-size: 14px;
+    font-weight: 400;
+    color: #757575;
+    margin-bottom: 20px;
+}
+.div34 h4{
+    font-size: 18px;
+    font-weight: 500;
+    color: #333333;
+    margin-bottom: 33px;
+}
+.div34 p{
+    font-size: 14px;
+    font-weight: 400;
+    color: #757575;
+    margin-bottom: 20px;
+}
+
+.div35 {
+    display: flex;
+    width: 250px;
+    height: 40px;
+    border: 1px solid #000000;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.div35 input {
+    min-width: 0;
+    border: none;
+    padding: 0 27px;
+    font-size: 14px;
+    z-index: -1;
+}
+.div35 button {
+    width: 60px;
+    border: none;
+    background-color: #8caf3d;
+    color: white;
+    font-size: 14px;
+    font-weight: 500;
+}
+.div36{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.div36 h5{
+    font-size: 14px;
+    font-weight: 400;
+}
+.container4{
+    display: flex;
+    justify-content: center;
+}
