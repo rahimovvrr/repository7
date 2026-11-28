@@ -1,5 +1,5 @@
 *{
-    max-width: 1400px;
+    max-width: 1260px;
     margin: 0;
     padding: 0;
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
@@ -70,7 +70,7 @@ header{
 }
 .container1{
     display: flex;
-    gap: 50px;
+    gap: 35px;
     justify-content: center;
     align-items: center;
 }
@@ -136,4 +136,132 @@ header{
 }
 .div7{
     line-height: 1.2;
+}
+
+
+
+
+.h21{
+    margin-bottom: 32px;
+    font-size: 38px;
+    font-weight: 500;
+    color: #333333;
+}
+.h21 span{
+    color: #8BAC3E;
+}
+.div8{
+    margin-bottom: 10px;
+    display: flex;
+    gap: 10px;
+}
+
+
+
+
+.container2{
+    margin-left: 100px;
+    margin-top: 60px;
+    margin-bottom: 120px;
+}
+.div8 div{
+    width: 6%;
+}
+.div9{
+    border-radius: 10px;
+    background-color: #F0FEEB;
+    padding: 30px 61px;
+    text-align: center;
+}
+.div9 h3{
+    font-size: 16px;
+    font-weight: 500;
+}
+.div9 h4{
+    font-size: 14;
+    font-weight: 400;
+}
+
+
+.div10{
+    border-radius: 10px;
+    background-color: #E6F3F5;
+    background-image: url(./115\ 2.png);
+    padding: 30px 61px;
+    text-align: center;
+}
+.div10 h3{
+    font-size: 16px;
+    font-weight: 500;
+}
+.div10 h4{
+    font-size: 14;
+    font-weight: 400;
+}
+
+.div11{
+    border-radius: 10px;
+    background-color: #EAEEFA;
+    padding: 30px 61px;
+    text-align: center;
+}
+.div11 h3{
+    font-size: 16px;
+    font-weight: 500;
+}
+.div11 h4{
+    font-size: 14;
+    font-weight: 400;
+}
+
+.div12{
+    border-radius: 10px;
+    background-color: #F9EEF3;
+    padding: 30px 61px;
+    text-align: center;
+}
+.div12 h3{
+    font-size: 16px;
+    font-weight: 500;
+}
+.div12 h4{
+    font-size: 14;
+    font-weight: 400;
+}
+
+.div13{
+    border-radius: 10px;
+    background-color: #F3F7D9;
+    padding: 30px 61px;
+    text-align: center;
+}
+.div13 h3{
+    font-size: 16px;
+    font-weight: 500;
+}
+.div13 h4{
+    font-size: 14;
+    font-weight: 400;
+}
+.div14{
+    border-radius: 10px;
+    background-color: #F0FEEB;
+    padding-right: 85px;
+}
+.div16{
+    justify-content: end;
+    margin-right: 155px;
+    display: flex;
+    gap: 15px;
+}
+.div17{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 16px;
+    font-weight: 500;
+    color: white;
+    background-color: #8BAC3E;
+    padding: 15px;
+    border-radius: 50px;
 }
